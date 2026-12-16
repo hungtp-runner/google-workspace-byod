@@ -1,0 +1,11 @@
+{
+  "relay_secret": "REPLACE_LOCALLY",
+  "request_id": "stable-demo-event-0001",
+  "payload": {
+    "type": "block_actions",
+    "user": { "id": "U_DEMO_OWNER" },
+    "channel": { "id": "C_DEMO_SUPPORT" },
+    "message": { "ts": "100.001", "blocks": [] },
+    "actions": [{ "action_id": "pd_user_done", "value": "user_done_2" }]
+  }
+}
